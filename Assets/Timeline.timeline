@@ -1,0 +1,19 @@
+%YAML 1.1
+--- !ScriptCustomExternalObject &1
+name: !<str> Timeline
+guid: {a: 5640505358932126653, b: 11338591603894409638}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5478345887293941992, b: 9132598706724027785}
+  properties:
+    __class: Map
+    __scriptClassName: !<str> TimelineAsset
+    durationMode: 0
+    fixedDuration: 0
+    frameRate: 30
+    m_enablePlayRange: false
+    m_playRangeBegin: 0
+    m_playRangeEnd: 15
+    muted: false
+    volume: 100

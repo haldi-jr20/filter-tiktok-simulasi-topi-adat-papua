@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "e7722364-2b31-01ae-8fa2-7e3e688dd60d",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Desain tanpa judul",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "D:\\download\\Desain tanpa judul.png",
+    "references": []
+  }
+]

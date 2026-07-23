@@ -1,0 +1,51 @@
+{
+	"name": "Event Response: Cycle Children Visibility",
+	"nameKey": "graph_event_response_cycle_children_visibility_name",
+	"id": "b52ad345-12a4-7c70-5ff8-581cc51328dd",
+	"inputs": [
+		{
+			"name": "Enter",
+			"nameKey": "graph_event_response_cycle_children_visibility_input_enter",
+			"description": "Execute this node",
+			"descriptionKey": "graph_event_response_cycle_children_visibility_input_enter_description",
+			"type": "Pulse",
+			"displayType": "Exec",
+			"displayTypeKey": "graph_type_exec"
+		},
+		{
+			"name": "Target Parent",
+			"nameKey": "graph_event_response_cycle_children_visibility_input_targetparent",
+			"description": "The parent of the child objects to be displayed",
+			"descriptionKey": "graph_event_response_cycle_children_visibility_input_targetparent_description",
+			"type": "Entity",
+			"displayType": "Scene Object",
+			"displayTypeKey": "graph_type_sceneobject"
+		},
+		{
+			"name": "Order",
+			"nameKey": "graph_event_response_cycle_children_visibility_input_order",
+			"description": "The order in which the child objects appear. Loop outputs values continuously in the order set; Random outputs values at random (may repeat); Shuffle outputs all values once in random order (no repetition).",
+			"descriptionKey": "graph_event_response_cycle_children_visibility_input_order_description",
+			"type": "String",
+			"displayType": "String",
+			"displayTypeKey": "graph_type_string"
+		}
+	],
+	"outputs": [],
+	"groupTemplate": true,
+	"foldable": true,
+	"expandable": true,
+	"category": "Trigger & Response",
+	"categoryKey": "graph_category_triggerresponse",
+	"version": "2.0.0",
+	"description": "Shows the target parent's child objects one at a time when a trigger is received",
+	"descriptionKey": "graph_event_response_cycle_children_visibility_description",
+	"onlineWebsite": "graph_event_response_cycle_children_visibility_website",
+	"productTypes": [
+		"EHI",
+		"EHO",
+		"EHD"
+	],
+	"showInLibrary":["EHI"],
+	"subgraphPath": "CycleChildrenVisibility.ssubgraph"
+}

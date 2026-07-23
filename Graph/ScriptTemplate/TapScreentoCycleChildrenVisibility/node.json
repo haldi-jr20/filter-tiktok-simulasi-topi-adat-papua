@@ -1,0 +1,47 @@
+{
+	"name": "Tap Screen to Cycle Children Visibility",
+	"id": "2f296b99-abe6-9655-d947-6a0d67b5e455",
+	"category": "Interaction",
+	"description": "Shows the target parent's child objects one at a time when the screen is tapped",
+	"groupTemplate": true,
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"showInLibrary": [],
+	"foldable": true,
+	"expandable": true,
+	"inputs": [
+		{
+			"name": "Target Parent",
+			"type": "Entity",
+			"description": "The parent of the child objects to be displayed",
+			"displayType": "Scene Object",
+			"nameKey": "graph_tap_screen_to_cycle_children_visibility_input_targetparent",
+			"descriptionKey": "graph_tap_screen_to_cycle_children_visibility_input_targetparent_description",
+			"displayTypeKey": "graph_type_sceneobject"
+		},
+		{
+			"name": "Order",
+			"type": "String",
+			"description": "The order in which the child objects appear. Loop outputs values continuously in the order set; Random outputs values at random (may repeat); Shuffle outputs all values once in random order (no repetition).",
+			"displayType": "String",
+			"value_list": [
+				"Z",
+				"X",
+				"Y"
+			],
+			"nameKey": "graph_tap_screen_to_cycle_children_visibility_input_order",
+			"descriptionKey": "graph_tap_screen_to_cycle_children_visibility_input_order_description",
+			"displayTypeKey": "graph_type_string"
+		}
+	],
+	"outputs": [],
+	"subgraphPath": "TapScreentoCycleChildrenVisibility.ssubgraph",
+	"version": "1.0.0",
+	"nameKey": "graph_tap_screen_to_cycle_children_visibility_name",
+	"categoryKey": "graph_category_interaction",
+	"descriptionKey": "graph_tap_screen_to_cycle_children_visibility_description",
+	"onlineWebsite": "graph_tap_screen_to_cycle_children_visibility_website"
+}

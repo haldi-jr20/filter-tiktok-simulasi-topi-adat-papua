@@ -1,0 +1,24 @@
+[
+  {
+    "guid": {
+      "a": "2c8c9f03-a1d7-54b8-4cd4-e792557060b5",
+      "b": ""
+    },
+    "extraType": "ResItemTimelineTT",
+    "name": "Timeline",
+    "trackHeaderWidth": 500,
+    "tracksExpandedArr": [],
+    "kFrameTrackHeaderLabels": [],
+    "version": "0.1.0",
+    "rttiType": "TimelineAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\USER\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\InternalPlugins\\TimelineTT\\PluginResource\\timeline.timeline",
+    "references": []
+  }
+]
